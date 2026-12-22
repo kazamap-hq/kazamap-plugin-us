@@ -1,0 +1,9 @@
+[submodule "us"]
+	path = us
+	url = https://github.com/kazamap-hq/kazamap-plugin-us-region.git
+[submodule "en_us"]
+	path = en_us
+	url = https://github.com/kazamap-hq/kazamap-plugin-en_us.git
+[submodule "us_crs"]
+	path = us_crs
+	url = https://github.com/kazamap-hq/kazamap-plugin-us_crs.git

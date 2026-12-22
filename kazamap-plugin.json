@@ -1,0 +1,10 @@
+{
+    "id": "us_all",
+    "apiVersion": 1,
+    "version": "0.1.0",
+    "kind": "bundle",
+    "name": { "en_US": "United States (all packs)", "ja_JP": "米国用パック" },
+    "license": "Apache-2.0",
+    "maintainers": [{ "name": "Tasuku Kazama", "github": "tasukaz" }],
+    "packs": [{ "path": "us" }, { "path": "en_us" }, { "path": "us_crs" }]
+}
